@@ -1,0 +1,2 @@
+gradebook: gradebook.c
+	gcc $<

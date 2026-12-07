@@ -1,0 +1,2 @@
+gradestat: gradestat.c
+	gcc $<
